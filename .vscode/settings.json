@@ -1,0 +1,9 @@
+{
+    "runOnSave.commands": [
+        {
+            "match": "pleasanter-src\\\\.*\\\\.*\\.*$",
+            "command": "node index.js '${file}'",
+            "runIn": "terminal"
+        }
+    ],
+}
